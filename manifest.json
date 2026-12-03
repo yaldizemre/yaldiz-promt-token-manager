@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Yaldız Promt/Token Manager",
+  "version": "3.0.0",
+  "description": "Claude'da prompt gönderimini zamanlar: limit varsa ekrandaki yenilenme süresini bekler, sonra hazır promptu yazıp Enter ile bir kez gönderir. Yalın sürüm: arka plan yok, sayfa yenileme yok, yeni sekme yok.",
+  "author": {
+    "email": "emreyaldiz@gmail.com"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://claude.ai/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ]
+}

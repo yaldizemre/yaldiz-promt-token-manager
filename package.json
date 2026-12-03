@@ -1,0 +1,23 @@
+{
+  "name": "yaldiz-promt-token-manager",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Yaldız Promt/Token Manager (yalın sürüm)",
+  "author": "emreyaldiz@gmail.com",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --check content.js",
+    "test:unit": "node tests/unit/patterns.js",
+    "test:send-now": "node tests/e2e/send-now.js",
+    "test:limit-wait": "node tests/e2e/limit-wait.js",
+    "test:limit-late-a": "node tests/e2e/limit-late.js A",
+    "test:limit-late-b": "node tests/e2e/limit-late.js B",
+    "test:cancel": "node tests/e2e/cancel.js",
+    "test:time-field": "node tests/e2e/time-field.js",
+    "test:reload-resume": "node tests/e2e/reload-resume.js",
+    "test:multitab": "node tests/e2e/multitab.js",
+    "test:noresend": "node tests/e2e/noresend.js slowClear && node tests/e2e/noresend.js enterBroken",
+    "test:fuzz": "node tests/e2e/fuzz.js 1 60"
+  },
+  "devDependencies": { "puppeteer": "^25.8.0" }
+}
