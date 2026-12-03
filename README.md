@@ -41,6 +41,7 @@ Limit; "5 saatlik mesaj sınırınıza ulaştınız", "Duraklatıldı: Ücretsiz
 
 1. `chrome://extensions` aç, **Geliştirici modu**nu aç.
 2. **Paketlenmemiş öğe yükle** ile bu klasörü seç. Claude sekmesini yenile.
+<img width="1359" height="511" alt="image" src="https://github.com/user-attachments/assets/f1f1e0bb-c3f9-4dd3-8bfa-ce2b43666d77" />
 
 ## Sınırlar
 
